@@ -18,7 +18,7 @@
   <a href="mailto:dediegosc@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Ubicación-Arequipa%2C%20Perú-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Ubicación: Arequipa, Perú" />
+  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Arequipa%2C%20Per%C3%BA-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Ubicación: Arequipa, Perú" />
   <img src="https://komarev.com/ghpvc/?username=deDiegoSC&label=VISITAS&color=1E3A8A&style=for-the-badge" alt="Profile Views" />
 </div>
 
@@ -116,8 +116,12 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deDiegoSC&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deDiegoSC&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" height="175" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deDiegoSC&theme=tokyonight" width="90%" alt="GitHub Profile Details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deDiegoSC&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deDiegoSC&theme=tokyonight" height="175" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -136,7 +140,7 @@ Si buscas un desarrollador comprometido con buenas prácticas, aprendizaje conti
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar en LinkedIn" />
 </a>
 <a href="mailto:dediegosc@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Email" />
+  <img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Email" />
 </a>
 <a href="https://github.com/deDiegoSC">
   <img src="https://img.shields.io/badge/GitHub-deDiegoSC-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub deDiegoSC" />

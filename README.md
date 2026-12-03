@@ -12,10 +12,10 @@
 
 <!-- Quick Contact & Location Badges -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/TU-LINKEDIN" target="_blank">
+  <a href="www.linkedin.com/in/diego-soncco-c" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tu.correo@ejemplo.com">
+  <a href="mailto:dediegosc@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Ubicación-Arequipa%2C%20Perú-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Ubicación: Arequipa, Perú" />

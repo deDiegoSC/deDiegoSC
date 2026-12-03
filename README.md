@@ -1,6 +1,6 @@
 <!-- Banner Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Diego%20Soncco&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Full-Stack%20%26%20AI%20Developer&descAlignY=58" width="100%" alt="Diego Soncco Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Diego%20Soncco&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Full-Stack%20%2B%20AI%20Developer&descAlignY=58" width="100%" alt="Diego Soncco Banner" />
 </div>
 
 <!-- Animated Subtitle -->

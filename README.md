@@ -26,9 +26,9 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Universidad Tecnológica del Perú (UTP - Arequipa)**, enfocado en el diseño e implementación de soluciones de software escalables y aplicaciones basadas en Inteligencia Artificial.
+Soy **Bachiller en Ingeniería de Sistemas e Informática** por la **Universidad Tecnológica del Perú (UTP - Arequipa)**, enfocado en el diseño e implementación de soluciones de software escalables y aplicaciones basadas en Inteligencia Artificial.
 
-- 🏥 **Experiencia en Sector Salud:** Practicante de Desarrollo de Software en **SOSNET Perú**, participando en el desarrollo de **SOSCliNet** para clínicas.
+- 🏥 **Experiencia en Sector Salud:** Practicante de Desarrollo de Software en **SOSNET Perú** (2026), desarrollando y dando soporte a **SOSCliNet** en **7 clínicas y consultorios** (Facturación, Asistencial, Estadístico y Farmacia).
 - 🏗️ **Arquitectura & Backend:** Experiencia construyendo sistemas distribuidos con **Java 21, Spring Boot, Spring Cloud, OAuth2/JWT** y contenedores **Docker**.
 - 🎨 **Desarrollo Frontend:** Interfaces modernas y responsivas con **React, Vite y Tailwind CSS**.
 - 🛰️ **IA & Geoespacial (Tesis):** Actualmente desarrollando un sistema de **detección temprana de sequías bajo escenarios de El Niño** mediante **Deep Learning (PyTorch / U-Net)**, **Google Earth Engine** y embeddings fundacionales de **AlphaEarth**.
@@ -39,9 +39,10 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
 
 ## 💼 Experiencia Profesional
 
-### 🏥 SOSNET Perú — *Practicante de Desarrollo de Software* (Mayo – Diciembre)
-- Participación en el desarrollo y mantenimiento de **SOSCliNet**, sistema clínico y hospitalario especializado para clínicas.
-- Trabajo colaborativo dentro de un equipo enfocado en soluciones de software de alta criticidad para la gestión médica y operativa del sector salud.
+### 🏥 SOSNET Perú — *Practicante de Desarrollo de Software* (Mayo – Diciembre 2026)
+- Desarrollo, mantenimiento y soporte evolutivo de **SOSCliNet**, sistema clínico-hospitalario en producción para **7 clínicas y consultorios**.
+- Implementación de ajustes funcionales y resolución de incidencias en módulos críticos de negocio: **Facturación, Asistencial, Estadístico y Farmacia**.
+- Análisis y traducción de requerimientos operativos del personal médico y administrativo en soluciones técnicas estables.
 
 ---
 
@@ -84,6 +85,7 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
@@ -102,7 +104,7 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
 
 - **Arquitectura Backend:** Microservicios con **Spring Boot 3.5**, **Spring Cloud Gateway**, **Netflix Eureka** (Service Discovery) y seguridad **OAuth 2.0 + JWT** con control de acceso por roles (`ADMIN`, `BOSS`, `USER`).
 - **Frontend:** SPA desarrollada en **React 18 + Vite + Tailwind CSS**.
-- **Calidad & Despliegue:** Persistencia en **MySQL 8.0**, documentación con **Swagger/OpenAPI**, pruebas con **JUnit 5 + Mockito** y orquestación mediante **Docker Compose** (`dev` / `prod`).
+- **Calidad & Despliegue:** Persistencia en **MySQL 8.0**, documentación con **Swagger/OpenAPI**, pruebas con **JUnit 5 + Mockito**, contenerización con **Docker Compose** (`dev` / `prod`), **HTTPS automatizado con Caddy** y pipelines de **CI en GitHub Actions cubriendo 9 servicios**.
 
 ### 2. 🛰️ Detección Temprana de Sequías bajo Escenarios de El Niño *(Tesis — En desarrollo)*
 > **Pipeline geoespacial *end-to-end* de Deep Learning para segmentación de parcelas agrícolas y recomendación hídrica en Arequipa y el Valle de Camaná.**

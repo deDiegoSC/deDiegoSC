@@ -32,6 +32,7 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
 - 🏗️ **Arquitectura & Backend:** Experiencia construyendo sistemas distribuidos con **Java 21, Spring Boot, Spring Cloud, OAuth2/JWT** y contenedores **Docker**.
 - 🎨 **Desarrollo Frontend:** Interfaces modernas y responsivas con **React, Vite y Tailwind CSS**.
 - 🛰️ **IA & Geoespacial (Tesis):** Actualmente desarrollando un sistema de **detección temprana de sequías bajo escenarios de El Niño** mediante **Deep Learning (PyTorch / U-Net)**, **Google Earth Engine** y embeddings fundacionales de **AlphaEarth**.
+- 🤖 **Desarrollo Asistido por IA:** Manejo de agentes autónomos de programación y flujos de trabajo con **Antigravity** para acelerar desarrollo, refactorización, documentación y automatización.
 - 🚀 **Objetivo:** Abierto a oportunidades como **Backend Developer**, **Full-Stack Developer** o **Data / ML Engineer Junior**, aportando código limpio, buenas prácticas de Git y mentalidad orientada a resultados.
 
 ---
@@ -75,6 +76,8 @@ Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Un
   <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" alt="Google Earth Engine" />
   <img src="https://img.shields.io/badge/GeoPandas_%2F_Rasterio-139C5A?style=for-the-badge&logo=python&logoColor=white" alt="GeoPandas y Rasterio" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge&logo=google&logoColor=38BDF8" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Google_Antigravity-0F172A?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" alt="Google Antigravity" />
 </p>
 
 ### 🐳 DevOps, Testing & Herramientas

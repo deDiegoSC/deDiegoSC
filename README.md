@@ -1,6 +1,6 @@
 <!-- Banner Header -->
 <div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Diego%20Soncco&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Full-Stack%20%2B%20AI%20Developer&descAlignY=58" width="100%" alt="Diego Soncco Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Diego%20Soncco&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Full-Stack%20%2B%20AI%20Developer&descAlignY=58" width="100%" alt="Diego Soncco Banner" />
 </div>
 
 <!-- Animated Subtitle -->
@@ -28,10 +28,19 @@
 
 Soy estudiante/egresado de **Ingeniería de Sistemas e Informática** en la **Universidad Tecnológica del Perú (UTP - Arequipa)**, enfocado en el diseño e implementación de soluciones de software escalables y aplicaciones basadas en Inteligencia Artificial.
 
+- 🏥 **Experiencia en Sector Salud:** Practicante de Desarrollo de Software en **SOSNET Perú**, participando en el desarrollo de **SOSCliNet** para clínicas.
 - 🏗️ **Arquitectura & Backend:** Experiencia construyendo sistemas distribuidos con **Java 21, Spring Boot, Spring Cloud, OAuth2/JWT** y contenedores **Docker**.
 - 🎨 **Desarrollo Frontend:** Interfaces modernas y responsivas con **React, Vite y Tailwind CSS**.
 - 🛰️ **IA & Geoespacial (Tesis):** Actualmente desarrollando un sistema de **detección temprana de sequías bajo escenarios de El Niño** mediante **Deep Learning (PyTorch / U-Net)**, **Google Earth Engine** y embeddings fundacionales de **AlphaEarth**.
 - 🚀 **Objetivo:** Abierto a oportunidades como **Backend Developer**, **Full-Stack Developer** o **Data / ML Engineer Junior**, aportando código limpio, buenas prácticas de Git y mentalidad orientada a resultados.
+
+---
+
+## 💼 Experiencia Profesional
+
+### 🏥 SOSNET Perú — *Practicante de Desarrollo de Software* (Mayo – Diciembre)
+- Participación en el desarrollo y mantenimiento de **SOSCliNet**, sistema clínico y hospitalario especializado para clínicas.
+- Trabajo colaborativo dentro de un equipo enfocado en soluciones de software de alta criticidad para la gestión médica y operativa del sector salud.
 
 ---
 
